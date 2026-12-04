@@ -21,13 +21,11 @@
     --color-neutral-gray: #A3B0A6;
     --color-off-white: #F1F5F2;
 
-
     /* ----- TIPOGRAFIA ----- */
 
     --font-family-display: "Wix Madefor Display", sans-serif;
     --font-family-body: "Instrument Sans", sans-serif;
     --font-family-mono: "Spline Sans Mono", monospace;
-
 
     /* ----- SIZE ----- */
 
@@ -46,7 +44,6 @@
 
     --font-size-mono-sm: 13px;
 
-
     /* ----- LINE HEIGHT ----- */
 
     --line-height-display-lg: 54px;
@@ -63,7 +60,6 @@
     --line-height-label-md: 16px;
 
     --line-height-mono-sm: 18px;
-
 
     /* ----- WEIGHT ----- */
 
@@ -83,7 +79,6 @@
 
     --font-weight-mono-sm: 500;
 
-
     /* ----- LETTER SPACING ----- */
 
     --letter-spacing-display-lg: -0.75px;
@@ -100,5 +95,4 @@
     --letter-spacing-label-md: 0.25px;
 
     --letter-spacing-mono-sm: 0px;
-
 }
