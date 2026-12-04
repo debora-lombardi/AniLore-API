@@ -6,12 +6,45 @@
     <title>AniLore - API de Anime</title>
     <script src="./js/script.js" defer></script>
     <link rel="stylesheet" href="./src/style/style.css">
-
 </head>
 <body>
 
-    
-    
-    
+    <header>
+        <nav class="nav_logo">
+            <a href="">
+                <img src="./src/assets/image/Logo.svg" alt="Logo AniLore">
+                AniLore
+            </a>
+        </nav>
+
+        <nav class="nav_header">
+            <ul>
+                <li><a href="" class="home_page">Página Inicial</a></li>
+                <li><a href="">Explorar Animes</a></li>
+                <li><a href="">Categorias e Gêneros</a></li>
+            </ul>
+        </nav>
+
+        <div class="container_search">
+            <form action="" id="form_header" class="form_header">
+                <input
+                    type="search"
+                    class="input_search"
+                    id="input_search"
+                    placeholder="Buscar animes, personagens..."
+                    required
+                >
+
+                <button class="btn-search">
+                    <img src="./src/assets/image/Lupa.svg" alt="pesquisar">
+                </button>
+            </form>
+
+            <button class="btn-user">
+                <img src="./src/assets/image/User.svg" alt="usuario">
+            </button>
+        </div>
+    </header>
+
 </body>
 </html>
