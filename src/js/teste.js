@@ -127,3 +127,58 @@ buscarAnime();
 //         console.log('Anime:', data.data.attributes.canonicalTitle);
 //         console.log('Avaliação:', data.data.attributes.averageRating);
 //     })
+
+
+// const poster_image = document.getElementById("poster_image")
+// const title_anime = document.getElementById("title_anime")
+// const original_title = document.getElementById("original_title")
+// const synopsis = document.getElementById("synopsis")
+
+// const container = document.getElementById("container")
+
+
+// async function buscarAnime() {
+
+//     const res = await fetch("https://kitsu.io/api/edge/anime/207");
+
+//     const dados = await res.json();
+
+//     console.log(dados.data);
+
+//     title_anime.innerText = dados.data.attributes.canonicalTitle;
+//     poster_image.src = dados.data.attributes.posterImage.original;
+//     original_title.innerText = dados.data.attributes.titles.ja_jp;
+//     synopsis.innerText = dados.data.attributes.synopsis;
+
+//     const resArrayPersonagens = await fetch(dados.data.relationships.characters.links.related);
+
+//     const arrayPersonagens = await resArrayPersonagens.json();
+
+//     console.log(arrayPersonagens);
+
+//     const resUmPersonagem = await fetch(arrayPersonagens.data[9].relationships.character.links.related);
+
+//     const umPersonagem = await resUmPersonagem.json();
+
+//     console.log(umPersonagem);
+
+//     umPersonagem.forEach(element => {
+//             const card = document.createElement("div")
+//             card.className = "card_characters"
+//             card.innerHTML = `
+                
+                
+
+//                     <img id="character" src="${element.data.attributes.image.original}" alt="${element.data.attributes.name}">
+//                     <h3 id="name">${element.data.attributes.name}</h3>
+
+                      
+            
+//             `
+//             container.appendChild(card)
+
+//         });
+
+// }
+
+// buscarAnime()
