@@ -120,3 +120,10 @@ async function buscarAnime() {
 }
 
 buscarAnime();
+
+// fetch('https://kitsu.io/api/edge/anime/207')
+//     .then(response => response.json())
+//     .then(data => {
+//         console.log('Anime:', data.data.attributes.canonicalTitle);
+//         console.log('Avaliação:', data.data.attributes.averageRating);
+//     })
