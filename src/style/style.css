@@ -287,3 +287,29 @@ header {
 .card_characters:hover h3 {
     background-color: var(--color-secondary); /* #41EAD4 */
 }
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 48px;
+    height: 81px;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-primary);
+}
+
+.nav_github{
+    display: flex;
+    align-items: center;
+}
+
+.nav_github a{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-title-md);
+    font-weight: var(--font-weight-body-lg  );
+    color: var(--color-off-white);
+    text-decoration: none;  
+}
