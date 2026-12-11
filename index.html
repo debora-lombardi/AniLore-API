@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os personagens deste universo.">
+    <title>AniLore - API de Anime</title>
+    <script src="./src/js/script.js" defer></script>
+    <link rel="stylesheet" href="./src/style/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav_logo">
+            <a href="">
+                <img src="./src/assets/image/Logo.svg" alt="Logo AniLore">
+                AniLore
+            </a>
+        </nav>
+
+        <nav class="nav_header">
+            <ul>
+                <li><a href="" class="home_page">Página Inicial</a></li>
+                <li><a href="">Explorar Animes</a></li>
+                <li><a href="">Categorias e Gêneros</a></li>
+            </ul>
+        </nav>
+
+        <div class="container_search">
+            <form action="" id="form_header" class="form_header">
+                <input
+                    type="search"
+                    class="input_search"
+                    id="input_search"
+                    placeholder="Buscar animes, personagens..."
+                    required
+                >
+
+                <button class="btn-search">
+                    <img src="./src/assets/image/Lupa.svg" alt="pesquisar">
+                </button>
+            </form>
+
+            <button class="btn-user">
+                <img src="./src/assets/image/User.svg" alt="usuario">
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="container_hero">
+            <img src="./src/assets/image/Sakura_Card_Captors.jpe" alt="" id="poster_image" class="img_hero">
+            <div class="info_hero">
+
+                <div id="container_title" class="container_title">
+                    <h1 id="title_anime">Demon Slayer: Kimetsu no Yaiba</h1>
+                    <span id="original_title">Título original: 鬼滅の刃 (Kimetsu no Yaiba)</span>
+                </div>
+
+                <div class="container_synopsis">
+                    <h2>Sinopse</h2>
+                    <p id="synopsis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate eos debitis nemo eius delectus quas, blanditiis sit nostrum eveniet asperiores aliquid suscipit doloribus dignissimos a corporis voluptatem nesciunt. Nesciunt, fuga!</p>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+    <section class="container_characters">
+        <div class="title_characters">
+            <h2>Personagens</h2>
+            <span>Conheça os personagens deste universo.</span>
+        </div>
+
+        <div id="container" class="cards_group">
+
+            <!-- <div class="card_characters">
+                <img id="character" src="./src/assets/image/Carta_Clow.png" alt="">
+                <h3 id="name">Tanjiro Kamado</h3>
+            </div> -->
+
+        </div>
+
+    </section>
+
+    <footer>
+        <nav class="nav_logo">
+            <a href="">
+                <img src="./src/assets/image/Logo.svg" alt="Logo AniLore">
+                AniLore
+            </a>
+        </nav>
+
+        <nav class="nav_github">
+            <a href="https://github.com/debora-lombardi" target="_blank" rel="noreferrer noopener nofollow">
+                DéboraLombardi
+                <img src="./src/assets/image/Github-FF206E.svg" alt="Logo Github">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+</html>
