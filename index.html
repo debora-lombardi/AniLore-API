@@ -18,32 +18,21 @@
             </a>
         </nav>
 
-        <nav class="nav_header">
-            <ul>
-                <li><a href="" class="home_page">Página Inicial</a></li>
-                <li><a href="">Explorar Animes</a></li>
-                <li><a href="">Categorias e Gêneros</a></li>
-            </ul>
-        </nav>
-
         <div class="container_search">
             <form action="" id="form_header" class="form_header">
                 <input
                     type="search"
                     class="input_search"
                     id="input_search"
-                    placeholder="Buscar animes, personagens..."
+                    placeholder="Digite um número..."
                     required
                 >
 
-                <button class="btn-search">
+                <button id="btn_search" class="btn-search">
                     <img src="./src/assets/image/Lupa.svg" alt="pesquisar">
                 </button>
             </form>
 
-            <button class="btn-user">
-                <img src="./src/assets/image/User.svg" alt="usuario">
-            </button>
         </div>
     </header>
 
@@ -54,15 +43,28 @@
             <div class="info_hero">
 
                 <div id="container_title" class="container_title">
-                    <h1 id="title_anime">Demon Slayer: Kimetsu no Yaiba</h1>
-                    <span id="original_title">Título original: 鬼滅の刃 (Kimetsu no Yaiba)</span>
+                    <h1 id="title_anime"></h1>
+                    <span id="original_title"></span>
+                    <span id="anime_ID"></span>
                 </div>
 
                 <div class="container_synopsis">
                     <h2>Sinopse</h2>
-                    <p id="synopsis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate eos debitis nemo eius delectus quas, blanditiis sit nostrum eveniet asperiores aliquid suscipit doloribus dignissimos a corporis voluptatem nesciunt. Nesciunt, fuga!</p>
+                    <p id="synopsis"></p>
+                </div>
+
+                <div class="container_btn">
+                    <button id="btn_prev" class="btn_next">
+                        Prev
+                        <img src="./src/assets/image/Seta_Esquerda.svg" alt="Seta para esquerda">
+                    </button>
+                    <button id="btn_next" class="btn_next">
+                        Next
+                        <img src="./src/assets/image/Seta_Direita.svg" alt="Sete para direita">
+                    </button>
                 </div>
             </div>
+            
         </div>
         
     </main>
@@ -73,14 +75,7 @@
             <span>Conheça os personagens deste universo.</span>
         </div>
 
-        <div id="container" class="cards_group">
-
-            <!-- <div class="card_characters">
-                <img id="character" src="./src/assets/image/Carta_Clow.png" alt="">
-                <h3 id="name">Tanjiro Kamado</h3>
-            </div> -->
-
-        </div>
+        <div id="container" class="cards_group"></div>
 
     </section>
 
