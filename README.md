@@ -19,7 +19,7 @@
 
 ## 💻 Sobre o projeto
 
-AniLore - API de Anime é um projeto desenvolvido durante o curso de Desenvolvedor JavaScript para praticar o consumo de APIs com JavaScript. A aplicação utiliza a API pública da Kitsu para exibir várias informações sobre os animes que esta API possui.
+O AniLore é uma aplicação web desenvolvida durante o curso de Desenvolvedor JavaScript para praticar o consumo de APIs. O projeto utiliza a API pública da Kitsu para buscar e exibir informações sobre animes, como detalhes e títulos do catálogo.
 
 
 ## 🎨 Layout
