@@ -1,5 +1,5 @@
 <h1 align="center"> 
-	  <img src="./src/assets/images/solar_ufo-bold.png" alt="Icone alien"> AniLore - API de Anime - Concluído 
+	  <!-- <img src="./src/assets/images/solar_ufo-bold.png" alt="Icone a"> --> AniLore - API de Anime - Concluído 
 </h1>
 
 <p align="center">
