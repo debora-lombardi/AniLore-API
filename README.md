@@ -1,5 +1,5 @@
 <h1 align="center"> 
-	  <!-- <img src="./src/assets/images/solar_ufo-bold.png" alt="Icone a"> --> AniLore - API de Anime - Concluído 
+	  <img src="./src/assets/image/Logo.svg" alt="Icone a"> AniLore - API de Anime - Concluído 
 </h1>
 
 <p align="center">
@@ -23,7 +23,7 @@ AniLore - API de Anime é um projeto desenvolvido durante o curso de Desenvolved
 
 
 ## 🎨 Layout
-![Web](./src/assets/images/thumb-RickAndMorty.png)
+![Web](./src/assets/image/AniLore-API-de-Anime.svg)
 
 ## 🚀 Como executar o projeto
 
